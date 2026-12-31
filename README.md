@@ -1,5 +1,10 @@
 # Resonance — Singing Bowls Buyer Intelligence Dashboard
 
+## Live Demo
+
+🚀 **Live Dashboard:** [View Resonance Dashboard](https://singing-bowl-dashboard.vercel.app/)
+
+
 A React + Vite frontend prototype for the buyer discovery and email-marketing workflow described in the JP IT Staffing assessment video.
 
 ## Run locally
